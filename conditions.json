@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-12T06:14:30.054Z",
+  "updated": "2026-12-13T04:58:13.336Z",
   "mountains": {
-    "killington": null,
+    "killington": {
+      "baseDepth": null,
+      "summitDepth": null,
+      "recentSnow": null,
+      "openLifts": null,
+      "openRuns": null
+    },
     "stowe": {
       "baseDepth": null,
       "summitDepth": null,
